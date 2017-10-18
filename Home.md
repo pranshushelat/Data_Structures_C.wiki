@@ -2,7 +2,7 @@ Welcome to the Data_Structures_C wiki!
 
 The table of contents are as follows-
 01. Linked Lists
-    1.1 Singly Linked List
+1.1 Singly Linked List
     1.2 Doubly Linked List
     1.3 Circular Linked List
 02. Stacks
